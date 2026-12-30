@@ -1,1 +1,1 @@
-echo kop oylama muhimi harakat qilyapsan 
+ kop oylama muhimi harakat qilyapsan ! 
